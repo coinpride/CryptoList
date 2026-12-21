@@ -99,6 +99,7 @@ Curated collection of blockchain &amp; cryptocurrency links.
 * [CryptoFlash.io](https://cryptoflash.io) - Top 200+ cryptocurrencies news & rumors in real time!
 * [AmuletPlatform](https://amuletplatform.com/data/) - Real-time sentiment analysis of 24M+ posts about crypto from Reddit and Bitcointalk
 * [InTokenWeTrust](https://intwt.com/) - News aggregator platform with all media and blogs about cryptocurrency.
+* * [Moon Catcher Wire](https://www.mooncatcherwire.com/) - Crypto news board that ranks stories from many publishers by AI market-impact score, with RSS feeds, daily blog and free MCP server.
 
 
 # Price Trackers
