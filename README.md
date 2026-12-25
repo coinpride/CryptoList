@@ -304,6 +304,7 @@ Curated collection of blockchain &amp; cryptocurrency links.
 
 # Trading Tools
 * [Quadency](https://quadency.com) - Crypto trading and real-time portfolio analytics.
+* [Bitpont Bridge](https://www.bitpont.com/bridge/) - Compare cross-chain quotes by expected output, fees and estimated arrival time.
 
 # For Developers
 ## API
