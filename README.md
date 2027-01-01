@@ -367,6 +367,7 @@ Curated collection of blockchain &amp; cryptocurrency links.
 * [WhatIsMyHashRate?](http://www.whatismyhashrate.com/) - Measure your browser's hashrate.
 * [CoinHive](https://coinhive.com/) - Install JS miner on your website.
 * [bfgminer](https://github.com/luke-jr/bfgminer) - Multi-threaded miner for ASICs built in C.
+* [AUSMiningPool](https://ausminingpool.com) - Australian PPLNS pool that merge-mines Litecoin, Dogecoin and 12+ Scrypt coins from one miner, plus a Zcash pool. No account, low fee.
 
 # Games
 * [CryptoKitties](https://www.cryptokitties.co/) - Collect, breed and trade rare kitties in one of the world's first blockchain games.
